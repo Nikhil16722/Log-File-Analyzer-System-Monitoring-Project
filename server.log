@@ -1,0 +1,8 @@
+INFO Server started successfully
+INFO User logged in
+ERROR Database connection failed
+INFO Data fetched from API
+WARNING Disk space low
+ERROR Timeout while calling external service
+INFO User logged out
+ERROR Invalid credentials provided
